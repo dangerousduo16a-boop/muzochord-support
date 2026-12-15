@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171916">
+  <meta name="description" content="Get help with MuzoChord, the music theory learning app. Find answers to common questions or contact support.">
+  <title>MuzoChord Support</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #171916;
+      --panel: #20231e;
+      --panel-soft: #252820;
+      --text: #f2efe6;
+      --muted: #b8b5a9;
+      --brass: #c5a56a;
+      --brass-light: #dfc38f;
+      --line: rgba(223, 195, 143, .2);
+      --max: 900px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 50% -15%, rgba(197,165,106,.13), transparent 48%),
+        var(--bg);
+      color: var(--text);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    a { color: var(--brass-light); text-underline-offset: 3px; }
+    a:hover { color: #f0d9aa; }
+    .wrap { width: min(var(--max), calc(100% - 40px)); margin: 0 auto; }
+    header { padding: 68px 0 48px; text-align: center; }
+    .mark {
+      display: inline-grid; place-items: center; width: 54px; height: 54px;
+      border: 1px solid var(--brass); border-radius: 16px;
+      color: var(--brass-light); font-family: Georgia, serif; font-size: 27px;
+      margin-bottom: 18px;
+    }
+    .eyebrow {
+      color: var(--brass); text-transform: uppercase; letter-spacing: .19em;
+      font-size: 11px; font-weight: 700;
+    }
+    h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 500; }
+    h1 { font-size: clamp(42px, 8vw, 66px); line-height: 1.05; margin: 12px 0; }
+    .intro { color: var(--muted); max-width: 570px; margin: 0 auto; font-size: 18px; }
+    main { padding-bottom: 68px; }
+    section { margin: 0 0 22px; }
+    .section-heading { margin: 0 0 14px; font-size: 27px; }
+    .panel {
+      background: linear-gradient(145deg, rgba(255,255,255,.025), transparent 60%), var(--panel);
+      border: 1px solid var(--line); border-radius: 18px; padding: 25px;
+    }
+    .about p { color: var(--muted); margin: 8px 0 0; }
+    .faq details {
+      border-top: 1px solid var(--line); padding: 17px 0;
+    }
+    .faq details:first-of-type { border-top: 0; padding-top: 2px; }
+    .faq details:last-child { padding-bottom: 2px; }
+    summary {
+      cursor: pointer; list-style: none; font-weight: 600; padding-right: 28px;
+      position: relative;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::after {
+      content: "+"; color: var(--brass); position: absolute; right: 2px;
+      top: -2px; font-size: 22px; font-weight: 400;
+    }
+    details[open] summary::after { content: "−"; }
+    details p { color: var(--muted); margin: 10px 0 0; }
+    .contact { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: center; }
+    .contact p { color: var(--muted); margin: 7px 0 0; }
+    .button {
+      display: inline-block; background: var(--brass); color: #1c1b16;
+      text-decoration: none; font-weight: 700; padding: 12px 19px;
+      border-radius: 999px; white-space: nowrap;
+    }
+    .button:hover { background: var(--brass-light); color: #1c1b16; }
+    .note { color: var(--muted); font-size: 14px; margin-top: 14px; }
+    footer { border-top: 1px solid var(--line); color: var(--muted); padding: 24px 0 34px; text-align: center; font-size: 13px; }
+    @media (max-width: 620px) {
+      header { padding: 48px 0 34px; }
+      .wrap { width: min(100% - 28px, var(--max)); }
+      .panel { padding: 20px; }
+      .contact { grid-template-columns: 1fr; }
+      .button { justify-self: start; }
+    }
+  </style>
+</head>
+<body>
+  <header class="wrap">
+    <div class="mark" aria-hidden="true">M</div>
+    <div class="eyebrow">MuzoChord</div>
+    <h1>We're here to help.</h1>
+    <p class="intro">Questions about learning with MuzoChord? Find a quick answer below or get in touch with our support team.</p>
+  </header>
+
+  <main class="wrap">
+    <section class="panel about" aria-labelledby="about-title">
+      <div class="eyebrow">A little about the app</div>
+      <h2 class="section-heading" id="about-title">Make sense of music.</h2>
+      <p>MuzoChord is a music theory learning app designed to help you explore musical ideas, understand how music works, and build confidence step by step.</p>
+    </section>
+
+    <section class="panel faq" aria-labelledby="faq-title">
+      <div class="eyebrow">Help center</div>
+      <h2 class="section-heading" id="faq-title">Frequently asked questions</h2>
+
+      <details>
+        <summary>Who is MuzoChord for?</summary>
+        <p>MuzoChord is designed for people who want to begin learning music theory or make their existing understanding clearer. You can learn at your own pace.</p>
+      </details>
+      <details>
+        <summary>Do I need prior music knowledge?</summary>
+        <p>No prior music theory knowledge is required to get started. Begin with the introductory lessons and work through the ideas at a comfortable pace.</p>
+      </details>
+      <details>
+        <summary>Why can't I hear the sound?</summary>
+        <p>Check that your device volume is turned up, silent mode or audio routing is not preventing playback, and your headphones or Bluetooth device are connected as expected. If the issue continues, contact support and tell us which device and iOS version you're using.</p>
+      </details>
+      <details>
+        <summary>How do I report a problem or suggest an improvement?</summary>
+        <p>Email our support team. Please include a short description of what happened, the steps that led to it, your device model, iOS version, and the app version. Screenshots are helpful when relevant.</p>
+      </details>
+      <details>
+        <summary>Where can I get help with the app?</summary>
+        <p>Contact us using the email address in the Contact Support section below. We're happy to hear your questions, feedback, and suggestions.</p>
+      </details>
+    </section>
+
+    <section class="panel contact" aria-labelledby="contact-title">
+      <div>
+        <div class="eyebrow">Get in touch</div>
+        <h2 class="section-heading" id="contact-title">Contact Support</h2>
+        <p>Need a hand? Send us an email and we'll do our best to help.</p>
+        <p><a href="mailto:support.muzochord@gmail.com">support.muzochord@gmail.com</a></p>
+      </div>
+      <a class="button" href="mailto:support.muzochord@gmail.com?subject=MuzoChord%20Support">Email Support</a>
+    </section>
+    <p class="note">When contacting support, please don't include passwords, payment-card details, or other sensitive personal information.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year">2026</span> MuzoChord. All rights reserved.</div>
+  </footer>
+</body>
+</html>
